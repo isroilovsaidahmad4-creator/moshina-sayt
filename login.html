@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VORTEX MOTORS shaxsiy kabinet va administrator tizimiga kirish sahifasi." />
+  <title>Kirish va Boshqaruv — VORTEX MOTORS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="vm-body vm-dark-theme" data-page="login">
+  <div class="vm-preloader" id="vmPreloader" aria-hidden="true">
+    <div class="vm-preloader-inner">
+      <div class="vm-loader-ring"></div>
+      <span class="vm-loader-brand">VORTEX MOTORS</span>
+      <span class="vm-loader-sub">AUTHENTICATING SECURE GATEWAY...</span>
+    </div>
+  </div>
+
+  <div class="vm-bg-grid" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-cyan" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-crimson" aria-hidden="true"></div>
+
+  <header class="vm-header" id="vmHeader">
+    <div class="vm-container vm-header-inner">
+      <a href="index.html" class="vm-logo" aria-label="VORTEX MOTORS bosh sahifa">
+        <span class="vm-logo-mark">VX</span>
+        <span class="vm-logo-text">
+          <strong>VORTEX MOTORS</strong>
+          <small>FUTURE MOBILITY</small>
+        </span>
+      </a>
+
+      <nav class="vm-nav" id="vmNav" aria-label="Asosiy menyu">
+        <ul class="vm-nav-list">
+          <li class="vm-nav-item"><a href="index.html" class="vm-nav-link">Bosh sahifa</a></li>
+          <li class="vm-nav-item"><a href="models.html" class="vm-nav-link">Modellar</a></li>
+          <li class="vm-nav-item"><a href="configurator.html" class="vm-nav-link">Konfigurator</a></li>
+          <li class="vm-nav-item"><a href="charging.html" class="vm-nav-link">Quvvatlash</a></li>
+          <li class="vm-nav-item"><a href="shop.html" class="vm-nav-link">Do‘kon</a></li>
+          <li class="vm-nav-item"><a href="test-drive.html" class="vm-nav-link">Test-Drayv</a></li>
+        </ul>
+      </nav>
+
+      <div class="vm-header-actions">
+        <div class="vm-header-actions">
+        <button type="button" class="vm-theme-btn" id="themeToggleBtn" aria-label="Mavzuni almashtirish">
+          <span id="themeToggleIcon">🌙</span>
+          <span id="themeToggleLabel">Dark Mode</span>
+        </button>
+        <a href="shop.html#cart" class="vm-icon-btn" id="headerCartBtn" title="Savatcha">
+          <span class="vm-btn-label">Savatcha</span>
+          <span class="vm-badge" id="cartCountBadge">0</span>
+        </a>
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+        
+        <a href="login.html" class="vm-btn vm-btn-primary" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="vm-main" id="mainContent">
+    <section class="vm-auth-wrapper">
+      <div class="vm-auth-card">
+        <span class="vm-kicker">VORTEX ID &amp; ADMIN ACCESS</span>
+        <h1 style="font-family: var(--font-display); font-size: 1.75rem; margin-bottom: 8px;">Tizimga Kirish</h1>
+        <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 24px;">
+          Mijoz kabineti yoki Administrator boshqaruv paneliga kirish uchun elektron pochta va parolni kiriting.
+        </p>
+
+        <div class="vm-alert vm-alert-error" id="authErrorAlert"></div>
+        <div class="vm-alert vm-alert-success" id="authSuccessAlert"></div>
+
+        <form id="loginForm" class="vm-form-grid" style="grid-template-columns: 1fr;">
+          <div class="vm-form-group">
+            <label for="loginEmail" class="vm-label">Elektron pochta (Email)</label>
+            <input
+              type="email"
+              id="loginEmail"
+              class="vm-input"
+              placeholder="name@example.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="vm-form-group">
+            <label for="loginPassword" class="vm-label">Parol</label>
+            <input
+              type="password"
+              id="loginPassword"
+              class="vm-input"
+              placeholder="••••••••"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+
+          <div class="vm-form-group">
+            <button type="submit" class="vm-btn vm-btn-primary" style="width: 100%; margin-top: 6px;">
+              Kirishni Tasdiqlash
+            </button>
+          </div>
+        </form>
+
+        <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-subtle); font-size: 0.84rem; color: var(--text-muted);">
+          <p><strong>Xavfsizlik eslatmasi:</strong> Administrator hisob ma’lumotlari kiritilganda sessiya avtomatik tekshiriladi va <code style="color: var(--accent-cyan);">admin.html</code> boshqaruv paneliga yo‘naltiriladi.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vm-footer" id="vmFooter">
+    <div class="vm-container vm-footer-grid">
+      <div class="vm-footer-col">
+        <a href="index.html" class="vm-logo vm-logo-footer">
+          <span class="vm-logo-mark">VX</span>
+          <span class="vm-logo-text">
+            <strong>VORTEX MOTORS</strong>
+            <small>FUTURE MOBILITY</small>
+          </span>
+        </a>
+        <p class="vm-footer-desc">Yuqori texnologiyali elektr transport vositalari va aqlli mobillik ekotizimi.</p>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Sahifalar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="models.html">Modellar katalogi</a></li>
+          <li><a href="configurator.html">Avto konfigurator</a></li>
+          <li><a href="charging.html">Quvvatlash tarmog‘i</a></li>
+        </ul>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Xizmatlar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="shop.html">Do‘kon va aksessuarlar</a></li>
+          <li><a href="test-drive.html">Test-drayvga yozilish</a></li>
+          <li><a href="login.html">Kirish / Ro‘yxatdan o‘tish</a></li>
+          <li><a href="admin.html">Admin boshqaruv paneli</a></li>
+        </ul>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Aloqa Markazi</h4>
+        <ul class="vm-footer-links">
+          <li>Toshkent sh., Yunusobod / Markaziy Hub</li>
+          <li>+998 (71) 200-45-90</li>
+          <li>support@vortexmotors.uz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="vm-container vm-footer-bottom">
+      <p>© <span id="currentYear">2026</span> <strong>VORTEX MOTORS</strong>. Barcha huquqlar himoyalangan.</p>
+      <p class="vm-footer-note">Dark Mode Edition • Secure Authentication</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

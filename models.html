@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light"></html>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VORTEX MOTORS 100 ta elektromobil katalogi: giper-kuperlar, biznes sedanlar, SUV, kupe va pikaplar." />
+  <title>100 ta Modellar Katalogi — VORTEX MOTORS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="vm-body vm-dark-theme" data-page="models">
+  <div class="vm-preloader" id="vmPreloader" aria-hidden="true">
+    <div class="vm-preloader-inner">
+      <div class="vm-loader-ring"></div>
+      <span class="vm-loader-brand">VORTEX MOTORS</span>
+      <span class="vm-loader-sub">LOADING 100 VEHICLE FLEET...</span>
+    </div>
+  </div>
+
+  <div class="vm-bg-grid" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-cyan" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-crimson" aria-hidden="true"></div>
+
+  <header class="vm-header" id="vmHeader">
+    <div class="vm-container vm-header-inner">
+      <a href="index.html" class="vm-logo" aria-label="VORTEX MOTORS bosh sahifa">
+        <span class="vm-logo-mark">VX</span>
+        <span class="vm-logo-text">
+          <strong>VORTEX MOTORS</strong>
+          <small>FUTURE MOBILITY</small>
+        </span>
+      </a>
+
+      <nav class="vm-nav" id="vmNav" aria-label="Asosiy menyu">
+        <ul class="vm-nav-list">
+          <li class="vm-nav-item"><a href="index.html" class="vm-nav-link">Bosh sahifa</a></li>
+          <li class="vm-nav-item"><a href="models.html" class="vm-nav-link is-active">Modellar (100)</a></li>
+          <li class="vm-nav-item"><a href="configurator.html" class="vm-nav-link">Konfigurator</a></li>
+          <li class="vm-nav-item"><a href="charging.html" class="vm-nav-link">Quvvatlash</a></li>
+          <li class="vm-nav-item"><a href="shop.html" class="vm-nav-link">Do‘kon</a></li>
+          <li class="vm-nav-item"><a href="test-drive.html" class="vm-nav-link">Test-Drayv</a></li>
+        </ul>
+      </nav>
+
+      <div class="vm-header-actions">
+        <div class="vm-header-actions">
+        <button type="button" class="vm-theme-btn" id="themeToggleBtn" aria-label="Mavzuni almashtirish">
+          <span id="themeToggleIcon">🌙</span>
+          <span id="themeToggleLabel">Dark Mode</span>
+        </button>
+        <a href="shop.html#cart" class="vm-icon-btn" id="headerCartBtn" title="Savatcha">
+          <span class="vm-btn-label">Savatcha</span>
+          <span class="vm-badge" id="cartCountBadge">0</span>
+        </a>
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+       
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="vm-main" id="mainContent">
+    <section class="vm-page-hero">
+      <div class="vm-container">
+        <span class="vm-kicker">TO‘LIQ 100 TA MODEL EKOTIZIMI</span>
+        <h1 class="vm-hero-title"><span>VORTEX MOTORS</span> 100 ta Avtomobil Katalogi</h1>
+        <p class="vm-hero-desc">
+          Giper-kuperlardan tortib ekspeditsiya SUV va cyber-pikaplargacha — 100 ta noyob modifikatsiya ichidan o‘zingizga mosini qidiring, saralang va sozlang.
+        </p>
+      </div>
+    </section>
+
+    <section class="vm-section">
+      <div class="vm-container">
+        <!-- SEARCH & SORT TOOLBAR -->
+        <div class="vm-panel" style="margin-bottom: 28px; padding: 22px 24px;">
+          <div class="vm-form-grid" style="grid-template-columns: 1.5fr 1fr auto; align-items: end;">
+            <div class="vm-form-group">
+              <label for="fleetSearchInput" class="vm-label">Model nomi yoki seriyasi bo‘yicha qidirish</label>
+              <input
+                type="search"
+                id="fleetSearchInput"
+                class="vm-input"
+                placeholder="Masalan: Valkyrie, Sovereign, Horizon, Apex, Titan..."
+              />
+            </div>
+
+            <div class="vm-form-group">
+              <label for="fleetSortSelect" class="vm-label">Saralash tartibi</label>
+              <select id="fleetSortSelect" class="vm-select">
+                <option value="default">Tartib raqami (001 – 100)</option>
+                <option value="price-asc">Narx: Arzondan qimmatga</option>
+                <option value="price-desc">Narx: Qimmatdan arzonga</option>
+                <option value="hp-desc">Quvvat: Eng kuchlilar (HP)</option>
+                <option value="range-desc">Yurish zaxirasi: Eng uzoq (km)</option>
+              </select>
+            </div>
+
+            <div class="vm-form-group">
+              <div style="padding: 13px 18px; border-radius: var(--radius-sm); background: rgba(0, 229, 255, 0.08); border: 1px solid var(--border-strong); font-family: var(--font-display); font-size: 0.85rem; color: var(--accent-cyan);">
+                Topildi: <strong id="fleetVisibleCount">100</strong> / 100
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY TABS -->
+        <div class="vm-filter-tabs" id="fleetCategoryTabs" role="tablist" aria-label="100 ta model toifalari">
+          <button type="button" class="vm-tab-btn is-active" data-fleet-cat="all">Barchasi (100)</button>
+          <button type="button" class="vm-tab-btn" data-fleet-cat="hypercar">Giper-Kuper (20)</button>
+          <button type="button" class="vm-tab-btn" data-fleet-cat="sedan">Biznes Sedan (20)</button>
+          <button type="button" class="vm-tab-btn" data-fleet-cat="suv">Ekspeditsiya SUV (20)</button>
+          <button type="button" class="vm-tab-btn" data-fleet-cat="coupe">Sport Coupe (20)</button>
+          <button type="button" class="vm-tab-btn" data-fleet-cat="pickup">Cyber Pickup (20)</button>
+        </div>
+
+        <!-- DYNAMIC 100 CARS GRID -->
+        <div class="vm-grid-3" id="modelsCatalogGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vm-footer" id="vmFooter">
+    <div class="vm-container vm-footer-grid">
+      <div class="vm-footer-col">
+        <a href="index.html" class="vm-logo vm-logo-footer">
+          <span class="vm-logo-mark">VX</span>
+          <span class="vm-logo-text">
+            <strong>VORTEX MOTORS</strong>
+            <small>FUTURE MOBILITY</small>
+          </span>
+        </a>
+        <p class="vm-footer-desc">Yuqori texnologiyali elektr transport vositalari va aqlli mobillik ekotizimi.</p>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Sahifalar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="models.html">Modellar (100)</a></li>
+          <li><a href="configurator.html">Avto konfigurator</a></li>
+          <li><a href="charging.html">Quvvatlash tarmog‘i</a></li>
+        </ul>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Xizmatlar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="shop.html">Do‘kon va aksessuarlar</a></li>
+          <li><a href="test-drive.html">Test-drayvga yozilish</a></li>
+          <li><a href="login.html">Kirish / Ro‘yxatdan o‘tish</a></li>
+          <li><a href="admin.html">Admin boshqaruv paneli</a></li>
+        </ul>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Aloqa Markazi</h4>
+        <ul class="vm-footer-links">
+          <li>Toshkent sh., Yunusobod / Markaziy Hub</li>
+          <li>+998 (71) 200-45-90</li>
+          <li>support@vortexmotors.uz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="vm-container vm-footer-bottom">
+      <p>© <span id="currentYear">2026</span> <strong>VORTEX MOTORS</strong>. Barcha huquqlar himoyalangan.</p>
+      <p class="vm-footer-note">Dark Mode Edition • 100 Vehicle Fleet</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

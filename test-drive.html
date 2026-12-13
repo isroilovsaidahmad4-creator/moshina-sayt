@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VORTEX MOTORS avtomobillarini shaxsan sinab ko'ring: Toshkent, Samarqand va Buxoro avtosalonlarida test-drayvga yoziling." />
+  <title>Test-Drayv — VORTEX MOTORS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="vm-body vm-dark-theme" data-page="test-drive">
+  <div class="vm-preloader" id="vmPreloader" aria-hidden="true">
+    <div class="vm-preloader-inner">
+      <div class="vm-loader-ring"></div>
+      <span class="vm-loader-brand">VORTEX MOTORS</span>
+      <span class="vm-loader-sub">PREPARING TRACK BOOKING...</span>
+    </div>
+  </div>
+
+  <div class="vm-bg-grid" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-cyan" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-crimson" aria-hidden="true"></div>
+
+  <header class="vm-header" id="vmHeader">
+    <div class="vm-container vm-header-inner">
+      <a href="index.html" class="vm-logo" aria-label="VORTEX MOTORS bosh sahifa">
+        <span class="vm-logo-mark">VX</span>
+        <span class="vm-logo-text">
+          <strong>VORTEX MOTORS</strong>
+          <small>FUTURE MOBILITY</small>
+        </span>
+      </a>
+
+      <nav class="vm-nav" id="vmNav" aria-label="Asosiy menyu">
+        <ul class="vm-nav-list">
+          <li class="vm-nav-item"><a href="index.html" class="vm-nav-link">Bosh sahifa</a></li>
+          <li class="vm-nav-item"><a href="models.html" class="vm-nav-link">Modellar</a></li>
+          <li class="vm-nav-item"><a href="configurator.html" class="vm-nav-link">Konfigurator</a></li>
+          <li class="vm-nav-item"><a href="charging.html" class="vm-nav-link">Quvvatlash</a></li>
+          <li class="vm-nav-item"><a href="shop.html" class="vm-nav-link">Do‘kon</a></li>
+          <li class="vm-nav-item"><a href="test-drive.html" class="vm-nav-link is-active">Test-Drayv</a></li>
+        </ul>
+      </nav>
+
+      <div class="vm-header-actions">
+        <div class="vm-header-actions">
+        <button type="button" class="vm-theme-btn" id="themeToggleBtn" aria-label="Mavzuni almashtirish">
+          <span id="themeToggleIcon">🌙</span>
+          <span id="themeToggleLabel">Dark Mode</span>
+        </button>
+        <a href="shop.html#cart" class="vm-icon-btn" id="headerCartBtn" title="Savatcha">
+          <span class="vm-btn-label">Savatcha</span>
+          <span class="vm-badge" id="cartCountBadge">0</span>
+        </a>
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+        <a href="shop.html#cart" class="vm-icon-btn" id="headerCartBtn" title="Savatcha">
+          <span class="vm-btn-label">Savatcha</span>
+          <span class="vm-badge" id="cartCountBadge">0</span>
+        </a>
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="vm-main" id="mainContent">
+    <section class="vm-page-hero">
+      <div class="vm-container">
+        <span class="vm-kicker">SHAXSIY SINOV VA MASLAHAT</span>
+        <h1 class="vm-hero-title"><span>VORTEX MOTORS</span> Test-Drayvga Yozilish</h1>
+        <p class="vm-hero-desc">
+          O‘zingizga ma’qul model va shourumni tanlang. Yuborilgan ariza avtomatik ravishda Administrator boshqaruv paneliga tushadi.
+        </p>
+      </div>
+    </section>
+
+    <section class="vm-section">
+      <div class="vm-container vm-split-grid" style="align-items: start;">
+        <div class="vm-panel">
+          <div class="vm-alert vm-alert-success" id="tdSuccessAlert">
+            Arizangiz muvaffaqiyatli qabul qilindi! Menejerlarimiz tez orada bog‘lanishadi.
+          </div>
+
+          <form id="testDriveForm" class="vm-form-grid">
+            <div class="vm-form-group">
+              <label for="tdFullName" class="vm-label">To‘liq ismingiz</label>
+              <input type="text" id="tdFullName" class="vm-input" placeholder="Masalan: Saidahmad Isroilov" required />
+            </div>
+
+            <div class="vm-form-group">
+              <label for="tdPhone" class="vm-label">Telefon raqamingiz</label>
+              <input type="tel" id="tdPhone" class="vm-input" placeholder="+998 90 123 45 67" required />
+            </div>
+
+            <div class="vm-form-group">
+              <label for="tdModel" class="vm-label">Avtomobil modeli</label>
+              <select id="tdModel" class="vm-select">
+                <option value="VORTEX Valkyrie X">VORTEX Valkyrie X (Giper-Kuper)</option>
+                <option value="VORTEX Sovereign S">VORTEX Sovereign S (Biznes Sedan)</option>
+                <option value="VORTEX Horizon AWD">VORTEX Horizon AWD (SUV)</option>
+              </select>
+            </div>
+
+            <div class="vm-form-group">
+              <label for="tdShowroom" class="vm-label">Avtosalon filiali</label>
+              <select id="tdShowroom" class="vm-select">
+                <option value="Toshkent — Yunusobod Flagship">Toshkent — Yunusobod Flagship</option>
+                <option value="Toshkent — City Experience Center">Toshkent — City Experience Center</option>
+                <option value="Samarqand — Registon Hub">Samarqand — Registon Hub</option>
+              </select>
+            </div>
+
+            <div class="vm-form-group">
+              <label for="tdDate" class="vm-label">Qulay sana</label>
+              <input type="date" id="tdDate" class="vm-input" required />
+            </div>
+
+            <div class="vm-form-group">
+              <label for="tdTime" class="vm-label">Vaqt oralig‘i</label>
+              <select id="tdTime" class="vm-select">
+                <option value="10:00">10:00 — Ertalabki sessiya</option>
+                <option value="14:00">14:00 — Kunduzgi sessiya</option>
+                <option value="17:30">17:30 — Kechki trassa</option>
+              </select>
+            </div>
+
+            <div class="vm-form-group is-full">
+              <label for="tdNotes" class="vm-label">Qo‘shimcha izoh (ixtiyoriy)</label>
+              <textarea id="tdNotes" class="vm-textarea" rows="3" placeholder="Qaysi yo‘nalish yoki komplektatsiyani sinab ko‘rmoqchisiz?"></textarea>
+            </div>
+
+            <div class="vm-form-group is-full">
+              <button type="submit" class="vm-btn vm-btn-primary" style="width: 100%;">
+                Test-Drayv Arizasini Yuborish
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="vm-panel">
+          <span class="vm-kicker">SHOURUMLAR VA QOIDALAR</span>
+          <h2 class="vm-section-title" style="font-size: 1.65rem;">Sinov Safariga Tayyorgarlik</h2>
+          <ul class="vm-feature-bullets">
+            <li><strong>Haydovchilik guvohnomasi:</strong> Kamida 2 yillik amaldagi haydovchilik tajribasi talab etiladi.</li>
+            <li><strong>45 daqiqalik marshrut:</strong> Shahar tirbandligi va tezkor magistral dinamikasini bir vaqtda sinab ko‘rasiz.</li>
+            <li><strong>Shaxsiy instruktor:</strong> VORTEX muhandis-instruktori barcha avtopilot va sport rejimlarini ko‘rsatib beradi.</li>
+          </ul>
+          <img
+            src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSr1YdsC2_85pyS116NK52OfnGaaiVuBZNrgLxzZqfWbr8y1piZYCAJGSwahPJCDQwrp1OInX4VctUp-YU"
+            alt="VORTEX MOTORS avtosalonidagi elektromobil"
+            class="vm-rounded-img"
+            style="height: 250px;"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vm-footer" id="vmFooter">
+    <div class="vm-container vm-footer-grid">
+      <div class="vm-footer-col">
+        <a href="index.html" class="vm-logo vm-logo-footer">
+          <span class="vm-logo-mark">VX</span>
+          <span class="vm-logo-text">
+            <strong>VORTEX MOTORS</strong>
+            <small>FUTURE MOBILITY</small>
+          </span>
+        </a>
+        <p class="vm-footer-desc">Yuqori texnologiyali elektr transport vositalari va aqlli mobillik ekotizimi.</p>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Sahifalar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="models.html">Modellar katalogi</a></li>
+          <li><a href="configurator.html">Avto konfigurator</a></li>
+          <li><a href="charging.html">Quvvatlash tarmog‘i</a></li>
+        </ul>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Xizmatlar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="shop.html">Do‘kon va aksessuarlar</a></li>
+          <li><a href="test-drive.html">Test-drayvga yozilish</a></li>
+          <li><a href="login.html">Kirish / Ro‘yxatdan o‘tish</a></li>
+          <li><a href="admin.html">Admin boshqaruv paneli</a></li>
+        </ul>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Aloqa Markazi</h4>
+        <ul class="vm-footer-links">
+          <li>Toshkent sh., Yunusobod / Markaziy Hub</li>
+          <li>+998 (71) 200-45-90</li>
+          <li>support@vortexmotors.uz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="vm-container vm-footer-bottom">
+      <p>© <span id="currentYear">2026</span> <strong>VORTEX MOTORS</strong>. Barcha huquqlar himoyalangan.</p>
+      <p class="vm-footer-note">Dark Mode Edition • Test-Drive Portal</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

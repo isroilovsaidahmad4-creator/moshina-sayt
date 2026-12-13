@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VORTEX MOTORS Administrator boshqaruv paneli: arizalar, buyurtmalar, avtomobillar va mahsulotlarni boshqarish." />
+  <title>Admin Boshqaruv Paneli — VORTEX MOTORS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="vm-body vm-dark-theme" data-page="admin">
+  <div class="vm-preloader" id="vmPreloader" aria-hidden="true">
+    <div class="vm-preloader-inner">
+      <div class="vm-loader-ring"></div>
+      <span class="vm-loader-brand">VORTEX MOTORS</span>
+      <span class="vm-loader-sub">INITIALIZING ADMIN COMMAND...</span>
+    </div>
+  </div>
+
+  <div class="vm-bg-grid" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-cyan" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-crimson" aria-hidden="true"></div>
+
+  <header class="vm-header" id="vmHeader">
+    <div class="vm-container vm-header-inner">
+      <a href="index.html" class="vm-logo" aria-label="VORTEX MOTORS bosh sahifa">
+        <span class="vm-logo-mark">VX</span>
+        <span class="vm-logo-text">
+          <strong>VORTEX MOTORS</strong>
+          <small>ADMIN CONSOLE</small>
+        </span>
+      </a>
+
+      <nav class="vm-nav" id="vmNav" aria-label="Asosiy menyu">
+        <ul class="vm-nav-list">
+          <li class="vm-nav-item"><a href="index.html" class="vm-nav-link">Bosh sahifa</a></li>
+          <li class="vm-nav-item"><a href="models.html" class="vm-nav-link">Modellar (100)</a></li>
+          <li class="vm-nav-item"><a href="configurator.html" class="vm-nav-link">Konfigurator</a></li>
+          <li class="vm-nav-item"><a href="charging.html" class="vm-nav-link">Quvvatlash</a></li>
+          <li class="vm-nav-item"><a href="shop.html" class="vm-nav-link">Do‘kon</a></li>
+          <li class="vm-nav-item"><a href="admin.html" class="vm-nav-link is-active">Admin Panel</a></li>
+        </ul>
+      </nav>
+
+      <div class="vm-header-actions">
+        <div class="vm-header-actions">
+        <button type="button" class="vm-theme-btn" id="themeToggleBtn" aria-label="Mavzuni almashtirish">
+          <span id="themeToggleIcon">🌙</span>
+          <span id="themeToggleLabel">Dark Mode</span>
+        </button>
+        <a href="shop.html#cart" class="vm-icon-btn" id="headerCartBtn" title="Savatcha">
+          <span class="vm-btn-label">Savatcha</span>
+          <span class="vm-badge" id="cartCountBadge">0</span>
+        </a>
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+        <button type="button" class="vm-btn vm-btn-outline vm-btn-sm" id="adminLogoutBtn">Chiqish</button>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="vm-main" id="mainContent">
+    <!-- ACCESS GUARD -->
+    <section class="vm-auth-wrapper" id="adminAccessGuard" style="display: none;">
+      <div class="vm-auth-card" style="text-align: center;">
+        <span class="vm-kicker" style="color: var(--accent-crimson);">CHEKLANGAN KIRISH</span>
+        <h1 style="font-family: var(--font-display); font-size: 1.55rem; margin-bottom: 12px;">Administrator Huquqi Talab Etiladi</h1>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;">
+          Boshqaruv paneliga kirish uchun avval tizimga administrator hisobi bilan kiring.
+        </p>
+        <a href="login.html" class="vm-btn vm-btn-primary">Kirish Sahifasiga O‘tish</a>
+      </div>
+    </section>
+
+    <!-- ADMIN DASHBOARD -->
+    <div class="vm-admin-layout" id="adminDashboardLayout">
+      <aside class="vm-admin-sidebar">
+        <div style="padding: 0 12px 16px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 12px;">
+          <span class="vm-kicker" style="margin-bottom: 4px;">SUPER ADMIN</span>
+          <div style="font-weight: 700; font-size: 0.9rem; word-break: break-all;" id="adminActiveEmail">isroilovsaidahmad4@gmail.com</div>
+          <div style="font-size: 0.76rem; color: var(--accent-emerald); margin-top: 4px;">● Sessiya faol</div>
+        </div>
+
+        <button type="button" class="vm-admin-nav-btn is-active" data-admin-tab="overview">
+          <span>Umumiy Ko‘rsatkichlar</span>
+        </button>
+        <button type="button" class="vm-admin-nav-btn" data-admin-tab="testdrives">
+          <span>Test-Drayv Arizalari</span>
+          <span class="vm-badge" id="adminSidebarBookingsCount">0</span>
+        </button>
+        <button type="button" class="vm-admin-nav-btn" data-admin-tab="orders">
+          <span>Buyurtmalar &amp; Savatcha</span>
+        </button>
+        <button type="button" class="vm-admin-nav-btn" data-admin-tab="fleet">
+          <span>Modellar &amp; Qo‘shish</span>
+        </button>
+      </aside>
+
+      <div class="vm-admin-main">
+        <!-- TAB 1: OVERVIEW -->
+        <div class="vm-admin-tab-panel" id="adminTab-overview">
+          <span class="vm-kicker">OPERATSION NAZORAT</span>
+          <h1 class="vm-section-title" style="font-size: 1.9rem;">VORTEX MOTORS Boshqaruv Markazi</h1>
+
+          <div class="vm-grid-4" style="margin-bottom: 32px;">
+            <div class="vm-info-card">
+              <span style="color: var(--text-muted); font-size: 0.82rem;">Jami Test-Drayv Arizalari</span>
+              <strong class="vm-metric-value" id="adminStatBookings">0</strong>
+            </div>
+            <div class="vm-info-card">
+              <span style="color: var(--text-muted); font-size: 0.82rem;">Savatchadagi Buyurtmalar</span>
+              <strong class="vm-metric-value" id="adminStatCartTotal">$0</strong>
+            </div>
+            <div class="vm-info-card">
+              <span style="color: var(--text-muted); font-size: 0.82rem;">Katalogdagi Modellar</span>
+              <strong class="vm-metric-value" id="adminStatModels">100</strong>
+            </div>
+            <div class="vm-info-card">
+              <span style="color: var(--text-muted); font-size: 0.82rem;">SuperCharge Xablari</span>
+              <strong class="vm-metric-value" style="color: var(--accent-emerald);">42 / 42</strong>
+            </div>
+          </div>
+
+          <div class="vm-panel" style="margin-bottom: 28px;">
+            <h2 style="font-family: var(--font-display); font-size: 1.18rem; margin-bottom: 12px;">Tezkor Boshqaruv</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 18px;">
+              Mijozlarning test-drayv arizalarini boshqaring (tasdiqlash, rad etish, o‘chirish), savatcha buyurtmalarini ko‘ring yoki yangi avtomobil qo‘shing.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="models.html" class="vm-btn vm-btn-primary vm-btn-sm">100 ta Model Katalogi</a>
+              <a href="configurator.html" class="vm-btn vm-btn-outline vm-btn-sm">Konfigurator</a>
+              <button type="button" class="vm-btn vm-btn-secondary vm-btn-sm" id="resetDemoDataBtn">Standart Arizalarni Tiklash</button>
+            </div>
+          </div>
+
+          <div class="vm-panel">
+            <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 14px;">So‘nggi Test-Drayv Arizalari</h3>
+            <div class="vm-table-wrap">
+              <table class="vm-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Mijoz</th>
+                    <th>Model</th>
+                    <th>Sana / Vaqt</th>
+                    <th>Holat</th>
+                  </tr>
+                </thead>
+                <tbody id="adminRecentBookingsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: TEST DRIVES -->
+        <div class="vm-admin-tab-panel" id="adminTab-testdrives" style="display: none;">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px;">
+            <div>
+              <span class="vm-kicker">MIJOZLAR MUROJAATLARI</span>
+              <h2 class="vm-section-title" style="font-size: 1.7rem; margin-bottom: 0;">Test-Drayv Arizalari Boshqaruvi</h2>
+            </div>
+            <input
+              type="search"
+              id="adminBookingSearch"
+              class="vm-input"
+              placeholder="Ism, telefon yoki model bo‘yicha qidirish..."
+              style="max-width: 320px;"
+            />
+          </div>
+
+          <div class="vm-table-wrap">
+            <table class="vm-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Mijoz Ismi</th>
+                  <th>Telefon</th>
+                  <th>Model</th>
+                  <th>Filial</th>
+                  <th>Sana / Vaqt</th>
+                  <th>Holat</th>
+                  <th>Amallar</th>
+                </tr>
+              </thead>
+              <tbody id="adminBookingsBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- TAB 3: ORDERS -->
+        <div class="vm-admin-tab-panel" id="adminTab-orders" style="display: none;">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px;">
+            <div>
+              <span class="vm-kicker">SAVATCHA VA KONFIGURATSIYALAR</span>
+              <h2 class="vm-section-title" style="font-size: 1.7rem; margin-bottom: 0;">Buyurtmalar Ro‘yxati</h2>
+            </div>
+            <button type="button" class="vm-btn vm-btn-outline vm-btn-sm" id="adminClearCartBtn">Savatchani Tozalash</button>
+          </div>
+
+          <div class="vm-table-wrap">
+            <table class="vm-table">
+              <thead>
+                <tr>
+                  <th>Mahsulot / Komplektatsiya</th>
+                  <th>Narx</th>
+                  <th>Soni</th>
+                  <th>Jami</th>
+                </tr>
+              </thead>
+              <tbody id="adminOrdersBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- TAB 4: ADD & VIEW CUSTOM MODELS -->
+        <div class="vm-admin-tab-panel" id="adminTab-fleet" style="display: none;">
+          <span class="vm-kicker">KATALOG BOSHQARUVI</span>
+          <h2 class="vm-section-title" style="font-size: 1.7rem;">Yangi Avtomobil Modeli Qo‘shish</h2>
+
+          <div class="vm-panel" style="max-width: 720px; margin-bottom: 28px;">
+            <form id="adminAddModelForm" class="vm-form-grid">
+              <div class="vm-form-group">
+                <label for="newModelName" class="vm-label">Model nomi</label>
+                <input type="text" id="newModelName" class="vm-input" placeholder="Masalan: VORTEX Spectre RS" required />
+              </div>
+              <div class="vm-form-group">
+                <label for="newModelPrice" class="vm-label">Narxi ($)</label>
+                <input type="number" id="newModelPrice" class="vm-input" placeholder="145000" min="10000" required />
+              </div>
+              <div class="vm-form-group">
+                <label for="newModelCategory" class="vm-label">Toifa</label>
+                <select id="newModelCategory" class="vm-select">
+                  <option value="hypercar">Giper-Kuper</option>
+                  <option value="sedan">Biznes Sedan</option>
+                  <option value="suv">Ekspeditsiya SUV</option>
+                  <option value="coupe">Sport Coupe</option>
+                  <option value="pickup">Cyber Pickup</option>
+                </select>
+              </div>
+              <div class="vm-form-group">
+                <label for="newModelRange" class="vm-label">Yurish zaxirasi (km)</label>
+                <input type="number" id="newModelRange" class="vm-input" value="750" min="200" max="1500" required />
+              </div>
+              <div class="vm-form-group is-full">
+                <button type="submit" class="vm-btn vm-btn-primary">Modelni Saqlash</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="vm-panel">
+            <h3 style="font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 14px;">Qo‘shilgan Maxsus Modellar</h3>
+            <div class="vm-table-wrap">
+              <table class="vm-table">
+                <thead>
+                  <tr>
+                    <th>Model Nomi</th>
+                    <th>Toifa</th>
+                    <th>Yurish Zaxirasi</th>
+                    <th>Narx</th>
+                    <th>Amal</th>
+                  </tr>
+                </thead>
+                <tbody id="adminCustomModelsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

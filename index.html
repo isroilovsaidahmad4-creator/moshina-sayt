@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VORTEX MOTORS — Kelajak elektromobillari, superkarlar, tezkor quvvatlash ekotizimi va aqlli avtosalon platformasi." />
+  <meta name="keywords" content="VORTEX MOTORS, elektromobil, superkar, avto konfigurator, test drayv, zaryadlash stansiyasi" />
+  <meta name="author" content="VORTEX MOTORS Engineering Team" />
+  <title>VORTEX MOTORS — Kelajak Avtomobillari va Aqlli Harakat Ekotizimi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="vm-body vm-dark-theme" data-page="home">
+  <div class="vm-preloader" id="vmPreloader" aria-hidden="true">
+    <div class="vm-preloader-inner">
+      <div class="vm-loader-ring"></div>
+      <span class="vm-loader-brand">VORTEX MOTORS</span>
+      <span class="vm-loader-sub">SYSTEM INITIALIZING...</span>
+    </div>
+  </div>
+
+  <div class="vm-bg-grid" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-cyan" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-crimson" aria-hidden="true"></div>
+
+  <header class="vm-header" id="vmHeader">
+    <div class="vm-container vm-header-inner">
+      <a href="index.html" class="vm-logo" aria-label="VORTEX MOTORS bosh sahifa">
+        <span class="vm-logo-mark">VX</span>
+        <span class="vm-logo-text">
+          <strong>VORTEX MOTORS</strong>
+          <small>FUTURE MOBILITY</small>
+        </span>
+      </a>
+
+      <nav class="vm-nav" id="vmNav" aria-label="Asosiy menyu">
+        <ul class="vm-nav-list">
+          <li class="vm-nav-item"><a href="index.html" class="vm-nav-link is-active">Bosh sahifa</a></li>
+          <li class="vm-nav-item"><a href="models.html" class="vm-nav-link">Modellar</a></li>
+          <li class="vm-nav-item"><a href="configurator.html" class="vm-nav-link">Konfigurator</a></li>
+          <li class="vm-nav-item"><a href="charging.html" class="vm-nav-link">Quvvatlash</a></li>
+          <li class="vm-nav-item"><a href="shop.html" class="vm-nav-link">Do‘kon</a></li>
+          <li class="vm-nav-item"><a href="test-drive.html" class="vm-nav-link">Test-Drayv</a></li>
+        </ul>
+      </nav>
+
+      <div class="vm-header-actions">
+        <div class="vm-header-actions">
+        <button type="button" class="vm-theme-btn" id="themeToggleBtn" aria-label="Mavzuni almashtirish">
+          <span id="themeToggleIcon">🌙</span>
+          <span id="themeToggleLabel">Dark Mode</span>
+        </button>
+        <a href="shop.html#cart" class="vm-icon-btn" id="headerCartBtn" title="Savatcha">
+          <span class="vm-btn-label">Savatcha</span>
+          <span class="vm-badge" id="cartCountBadge">0</span>
+        </a>
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+       
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="vm-main" id="mainContent">
+    <!-- 1. HERO SECTION -->
+    <section class="vm-hero" id="hero">
+      <div class="vm-container vm-hero-grid">
+        <div class="vm-hero-content">
+          <div class="vm-pill">
+            <span class="vm-dot-live"></span>
+            <span>YANGI AVLOD ELEKTRO-PLATFORMASI • 2026</span>
+          </div>
+          <h1 class="vm-hero-title">
+            TEZLIK VA ZAKOVATNING <span>YANGI CHEGARASI</span>
+          </h1>
+          <p class="vm-hero-desc">
+            <strong>VORTEX MOTORS</strong> karbonli aerodinamika, 1180 ot kuchiga ega elektr kuch qurilmasi va aqlli neyro-kokpitni bitta platformada birlashtiradi. Har bir burilish — mutlaq muvozanat va aniqlik.
+          </p>
+
+          <div class="vm-hero-cta">
+            <a href="configurator.html" class="vm-btn vm-btn-primary">Avtomobilni Yig‘ish</a>
+            <a href="test-drive.html" class="vm-btn vm-btn-secondary">Test-Drayvga Yozilish</a>
+            <a href="models.html" class="vm-btn vm-btn-ghost">Barcha Modellar</a>
+          </div>
+
+          <div class="vm-hero-metrics">
+            <div class="vm-metric-card">
+              <strong class="vm-metric-value" data-target="1.9">1.9s</strong>
+              <span class="vm-metric-label">0–100 km/soat</span>
+            </div>
+            <div class="vm-metric-card">
+              <strong class="vm-metric-value" data-target="840">840 km</strong>
+              <span class="vm-metric-label">Yurish zaxirasi (WLTP)</span>
+            </div>
+            <div class="vm-metric-card">
+              <strong class="vm-metric-value" data-target="1180">1180 HP</strong>
+              <span class="vm-metric-label">Maksimal quvvat</span>
+            </div>
+            <div class="vm-metric-card">
+              <strong class="vm-metric-value" data-target="14">14 min</strong>
+              <span class="vm-metric-label">10% dan 80% gacha quvvat</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vm-hero-visual">
+          <div class="vm-showcase-frame">
+            <div class="vm-showcase-tag">VORTEX GT-R APEX EDITION</div>
+            <img
+              src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSZnf1LdBvPJWSGnRPC7dZiFBZPyJ8q9DDohQIuNb8GdnVutSVWXbjj3R77eb4d6oMI4R1yBDOOIf8ELM8"
+              alt="Neon yorug'likli tunnelda yuqori tezlikda harakatlanayotgan VORTEX MOTORS sport avtomobili"
+              class="vm-showcase-img"
+            />
+            <div class="vm-telemetry-bar">
+              <div class="vm-telemetry-item">
+                <span>Aerodinamik qarshilik</span>
+                <strong>0.198 Cd</strong>
+              </div>
+              <div class="vm-telemetry-item">
+                <span>Batareya arxitekturasi</span>
+                <strong>900V Solid-Core</strong>
+              </div>
+              <div class="vm-telemetry-item">
+                <span>Avtopilot darajasi</span>
+                <strong>VORTEX Drive L4</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FEATURED MODELS SHOWCASE -->
+    <section class="vm-section vm-models-preview" id="featuredModels">
+      <div class="vm-container">
+        <div class="vm-section-head">
+          <span class="vm-kicker">FLAGMAN LINIYA</span>
+          <h2 class="vm-section-title">VORTEX MOTORS Modellar Qatori</h2>
+          <p class="vm-section-subtitle">
+            Shahar dinamikasidan tortib trassa rekordlarigacha — har bir model muhandislik aniqligi bilan yaratilgan.
+          </p>
+        </div>
+
+        <div class="vm-filter-tabs" role="tablist" aria-label="Model toifalari">
+          <button type="button" class="vm-tab-btn is-active" data-filter="all">Barchasi (3)</button>
+          <button type="button" class="vm-tab-btn" data-filter="hypercar">Giper-Kuper</button>
+          <button type="button" class="vm-tab-btn" data-filter="sedan">Biznes Sedan</button>
+          <button type="button" class="vm-tab-btn" data-filter="suv">Ekspeditsiya SUV</button>
+        </div>
+
+        <div class="vm-grid-3" id="featuredModelsGrid">
+          <article class="vm-car-card" data-category="hypercar">
+            <div class="vm-car-badge">LIMITED EDITION</div>
+            <div class="vm-car-media">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSZnf1LdBvPJWSGnRPC7dZiFBZPyJ8q9DDohQIuNb8GdnVutSVWXbjj3R77eb4d6oMI4R1yBDOOIf8ELM8"
+                alt="VORTEX Valkyrie X giper-kuper avtomobili"
+              />
+            </div>
+            <div class="vm-car-body">
+              <div class="vm-car-top">
+                <h3>VORTEX Valkyrie X</h3>
+                <span class="vm-car-price">$184,000</span>
+              </div>
+              <p class="vm-car-text">
+                To‘liq karbon monokok kuzov, to‘rt motorli vektorli moment boshqaruvi va faol orqa diffuzor.
+              </p>
+              <ul class="vm-spec-list">
+                <li><strong>Tezlashuv:</strong> 1.9s (0–100 km/soat)</li>
+                <li><strong>Quvvat:</strong> 1180 ot kuchi</li>
+                <li><strong>Zaxira:</strong> 680 km</li>
+              </ul>
+              <div class="vm-car-actions">
+                <a href="configurator.html?model=valkyrie-x" class="vm-btn vm-btn-primary vm-btn-sm">Sozlash</a>
+                <a href="models.html#valkyrie-x" class="vm-btn vm-btn-outline vm-btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="vm-car-card" data-category="sedan">
+            <div class="vm-car-badge vm-badge-cyan">LONG RANGE</div>
+            <div class="vm-car-media">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSr1YdsC2_85pyS116NK52OfnGaaiVuBZNrgLxzZqfWbr8y1piZYCAJGSwahPJCDQwrp1OInX4VctUp-YU"
+                alt="VORTEX Sovereign S elektr sedani"
+              />
+            </div>
+            <div class="vm-car-body">
+              <div class="vm-car-top">
+                <h3>VORTEX Sovereign S</h3>
+                <span class="vm-car-price">$96,500</span>
+              </div>
+              <p class="vm-car-text">
+                Uzoq safarlar va yuqori darajadagi qulaylik uchun yaratilgan panoramik tom va adaptiv pnevma-podveskali sedan.
+              </p>
+              <ul class="vm-spec-list">
+                <li><strong>Tezlashuv:</strong> 3.1s (0–100 km/soat)</li>
+                <li><strong>Quvvat:</strong> 760 ot kuchi</li>
+                <li><strong>Zaxira:</strong> 840 km</li>
+              </ul>
+              <div class="vm-car-actions">
+                <a href="configurator.html?model=sovereign-s" class="vm-btn vm-btn-primary vm-btn-sm">Sozlash</a>
+                <a href="models.html#sovereign-s" class="vm-btn vm-btn-outline vm-btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="vm-car-card" data-category="suv">
+            <div class="vm-car-badge vm-badge-emerald">ALL-TERRAIN AWD</div>
+            <div class="vm-car-media">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTPOPZE7bJ0KGTRYltppH4NpIz6pqKw1T_xAQyUonN1pzNbafVwp950SE9XgmmdjNjrwrGPNHRI3rM7PLY"
+                alt="VORTEX Horizon SUV interyeri va salon ko'rinishi"
+              />
+            </div>
+            <div class="vm-car-body">
+              <div class="vm-car-top">
+                <h3>VORTEX Horizon AWD</h3>
+                <span class="vm-car-price">$112,000</span>
+              </div>
+              <p class="vm-car-text">
+                Keng 7 o‘rinli salon, tog‘ va cho‘l yo‘llari uchun aqlli off-road rejimlari hamda 32 dyuymli markaziy displey.
+              </p>
+              <ul class="vm-spec-list">
+                <li><strong>Tezlashuv:</strong> 3.8s (0–100 km/soat)</li>
+                <li><strong>Quvvat:</strong> 820 ot kuchi</li>
+                <li><strong>Zaxira:</strong> 760 km</li>
+              </ul>
+              <div class="vm-car-actions">
+                <a href="configurator.html?model=horizon-awd" class="vm-btn vm-btn-primary vm-btn-sm">Sozlash</a>
+                <a href="models.html#horizon-awd" class="vm-btn vm-btn-outline vm-btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SMART COCKPIT & INTERIOR -->
+    <section class="vm-section vm-cockpit-section" id="smartCockpit">
+      <div class="vm-container vm-split-grid">
+        <div class="vm-split-media">
+          <img
+            src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTPOPZE7bJ0KGTRYltppH4NpIz6pqKw1T_xAQyUonN1pzNbafVwp950SE9XgmmdjNjrwrGPNHRI3rM7PLY"
+            alt="Zamonaviy elektromobil ichki saloni, rul va markaziy sensorli ekran"
+            class="vm-rounded-img"
+          />
+        </div>
+        <div class="vm-split-content">
+          <span class="vm-kicker">NEYRO-KOKPIT OS 4.0</span>
+          <h2 class="vm-section-title">Haydovchiga Moslashuvchi Aqlli Salon</h2>
+          <p class="vm-section-desc">
+            Har bir <strong>VORTEX MOTORS</strong> saloni akustik izolyatsiya, tabiiy eko-alkantara, 28 dinamikli fazoviy audio tizim va real vaqtda yo‘l xavfini tahlil qiluvchi 360° sensorlar bilan jihozlangan.
+          </p>
+          <ul class="vm-feature-bullets">
+            <li><strong>60 FPS Markaziy Klavster:</strong> Navigatsiya, batareya harorati va kamera oqimini kechikishsiz ko‘rsatadi.</li>
+            <li><strong>Ovozli Yordamchi:</strong> Iqlim nazorati, marshrut va oynalarni bir so‘z bilan boshqaring.</li>
+            <li><strong>OTA Yangilanishlar:</strong> Avtomobilingiz har oy yangi funksiyalar va optimizatsiyalar oladi.</li>
+          </ul>
+          <div class="vm-inline-cta">
+            <a href="charging.html" class="vm-btn vm-btn-primary">Quvvatlash Tarmog‘i</a>
+            <a href="test-drive.html" class="vm-btn vm-btn-outline">Salonni Sinab Ko‘rish</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ECOSYSTEM PILLARS -->
+    <section class="vm-section vm-ecosystem" id="ecosystem">
+      <div class="vm-container">
+        <div class="vm-section-head">
+          <span class="vm-kicker">YAXLIT EKOTIZIM</span>
+          <h2 class="vm-section-title">Nega Aynan VORTEX MOTORS?</h2>
+          <p class="vm-section-subtitle">
+            Xarid jarayonidan tortib servis va quvvatlashgacha — barcha xizmatlar yagona raqamli tizimda.
+          </p>
+        </div>
+
+        <div class="vm-grid-4">
+          <div class="vm-info-card">
+            <div class="vm-info-num">01</div>
+            <h3>VORTEX SuperCharge</h3>
+            <p>480 kVt quvvatga ega tezkor stansiyalar tarmog‘i safar vaqtini minimal darajaga tushiradi.</p>
+            <a href="charging.html" class="vm-text-link">Stansiyalarni ko‘rish →</a>
+          </div>
+
+          <div class="vm-info-card">
+            <div class="vm-info-num">02</div>
+            <h3>Jonli Konfigurator</h3>
+            <p>Kuzov rangini, disk o‘lchamini va salon paketini tanlang hamda yakuniy narxni darhol hisoblang.</p>
+            <a href="configurator.html" class="vm-text-link">Konfiguratorni ochish →</a>
+          </div>
+
+          <div class="vm-info-card">
+            <div class="vm-info-num">03</div>
+            <h3>Rasmiy Aksessuarlar</h3>
+            <p>Uy Wallbox quvvatlagichlari, karbon elementlar va original ehtiyot qismlar kafolat bilan.</p>
+            <a href="shop.html" class="vm-text-link">Do‘konga o‘tish →</a>
+          </div>
+
+          <div class="vm-info-card">
+            <div class="vm-info-num">04</div>
+            <h3>Boshqaruv Markazi</h3>
+            <p>Avtorizatsiyadan o‘tgan administratorlar buyurtmalar, modellar va arizalarni markazlashgan holda boshqaradi.</p>
+            <a href="login.html" class="vm-text-link">Kabinetga kirish →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. QUICK TEST DRIVE & NEWSLETTER -->
+    <section class="vm-section vm-cta-banner" id="quickBooking">
+      <div class="vm-container vm-banner-box">
+        <div class="vm-banner-text">
+          <span class="vm-kicker">SHAXSIY TAJRIBA</span>
+          <h2>VORTEX MOTORS Rulida O‘zingizni Sinab Ko‘ring</h2>
+          <p>
+            Eng yaqin avtosalonimizni tanlang, qulay vaqtni belgilang va mutaxassisimiz hamrohligida test-drayvga chiqing.
+          </p>
+        </div>
+        <div class="vm-banner-actions">
+          <a href="test-drive.html" class="vm-btn vm-btn-primary">Hoziroq Yozilish</a>
+          <a href="login.html" class="vm-btn vm-btn-outline">Admin / Akkaunt</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vm-footer" id="vmFooter">
+    <div class="vm-container vm-footer-grid">
+      <div class="vm-footer-col">
+        <a href="index.html" class="vm-logo vm-logo-footer">
+          <span class="vm-logo-mark">VX</span>
+          <span class="vm-logo-text">
+            <strong>VORTEX MOTORS</strong>
+            <small>FUTURE MOBILITY</small>
+          </span>
+        </a>
+        <p class="vm-footer-desc">
+          Yuqori texnologiyali elektr transport vositalari, muhandislik yechimlari va aqlli mobillik xizmatlari.
+        </p>
+      </div>
+
+      <div class="vm-footer-col">
+        <h4>Sahifalar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="models.html">Modellar katalogi</a></li>
+          <li><a href="configurator.html">Avto konfigurator</a></li>
+          <li><a href="charging.html">Quvvatlash tarmog‘i</a></li>
+        </ul>
+      </div>
+
+      <div class="vm-footer-col">
+        <h4>Xizmatlar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="shop.html">Do‘kon va aksessuarlar</a></li>
+          <li><a href="test-drive.html">Test-drayvga yozilish</a></li>
+          <li><a href="login.html">Kirish / Ro‘yxatdan o‘tish</a></li>
+          <li><a href="admin.html">Admin boshqaruv paneli</a></li>
+        </ul>
+      </div>
+
+      <div class="vm-footer-col">
+        <h4>Aloqa Markazi</h4>
+        <ul class="vm-footer-links">
+          <li>Toshkent sh., Yunusobod / Markaziy Hub</li>
+          <li>+998 (71) 200-45-90</li>
+          <li>support@vortexmotors.uz</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="vm-container vm-footer-bottom">
+      <p>© <span id="currentYear">2026</span> <strong>VORTEX MOTORS</strong>. Barcha huquqlar himoyalangan.</p>
+      <p class="vm-footer-note">Dark Mode Edition • Multi-Page Web Architecture</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

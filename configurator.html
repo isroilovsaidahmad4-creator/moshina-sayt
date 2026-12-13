@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VORTEX MOTORS interaktiv avtomobil konfiguratori: model, kuzov rangi, disklar va avtopilot paketini tanlang." />
+  <title>Avto Konfigurator — VORTEX MOTORS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="vm-body vm-dark-theme" data-page="configurator">
+  <div class="vm-preloader" id="vmPreloader" aria-hidden="true">
+    <div class="vm-preloader-inner">
+      <div class="vm-loader-ring"></div>
+      <span class="vm-loader-brand">VORTEX MOTORS</span>
+      <span class="vm-loader-sub">INITIALIZING STUDIO CONFIGURATOR...</span>
+    </div>
+  </div>
+
+  <div class="vm-bg-grid" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-cyan" aria-hidden="true"></div>
+  <div class="vm-bg-glow vm-glow-crimson" aria-hidden="true"></div>
+
+  <header class="vm-header" id="vmHeader">
+    <div class="vm-container vm-header-inner">
+      <a href="index.html" class="vm-logo" aria-label="VORTEX MOTORS bosh sahifa">
+        <span class="vm-logo-mark">VX</span>
+        <span class="vm-logo-text">
+          <strong>VORTEX MOTORS</strong>
+          <small>FUTURE MOBILITY</small>
+        </span>
+      </a>
+
+      <nav class="vm-nav" id="vmNav" aria-label="Asosiy menyu">
+        <ul class="vm-nav-list">
+          <li class="vm-nav-item"><a href="index.html" class="vm-nav-link">Bosh sahifa</a></li>
+          <li class="vm-nav-item"><a href="models.html" class="vm-nav-link">Modellar</a></li>
+          <li class="vm-nav-item"><a href="configurator.html" class="vm-nav-link is-active">Konfigurator</a></li>
+          <li class="vm-nav-item"><a href="charging.html" class="vm-nav-link">Quvvatlash</a></li>
+          <li class="vm-nav-item"><a href="shop.html" class="vm-nav-link">Do‘kon</a></li>
+          <li class="vm-nav-item"><a href="test-drive.html" class="vm-nav-link">Test-Drayv</a></li>
+        </ul>
+      </nav>
+
+      <div class="vm-header-actions">
+        <div class="vm-header-actions">
+        <button type="button" class="vm-theme-btn" id="themeToggleBtn" aria-label="Mavzuni almashtirish">
+          <span id="themeToggleIcon">🌙</span>
+          <span id="themeToggleLabel">Dark Mode</span>
+        </button>
+        <a href="shop.html#cart" class="vm-icon-btn" id="headerCartBtn" title="Savatcha">
+          <span class="vm-btn-label">Savatcha</span>
+          <span class="vm-badge" id="cartCountBadge">0</span>
+        </a>
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      
+        <a href="login.html" class="vm-btn vm-btn-outline" id="headerAuthBtn">Kirish</a>
+        <button type="button" class="vm-burger" id="vmBurger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="vm-main" id="mainContent">
+    <section class="vm-page-hero">
+      <div class="vm-container">
+        <span class="vm-kicker">SHAXSIY KOMPLEKTATSIYA</span>
+        <h1 class="vm-hero-title"><span>VORTEX MOTORS</span> Studio Konfiguratori</h1>
+        <p class="vm-hero-desc">
+          Modelni, kuzov rangini, disk o‘lchamini va avtopilot darajasini tanlang — yakuniy narx va buyurtma xulosasi avtomatik hisoblanadi.
+        </p>
+      </div>
+    </section>
+
+    <section class="vm-section">
+      <div class="vm-container vm-split-grid" style="align-items: start;">
+        <!-- LEFT: LIVE PREVIEW & SUMMARY -->
+        <div class="vm-panel">
+          <div class="vm-showcase-frame" style="margin-bottom: 24px;">
+            <div class="vm-showcase-tag" id="cfgPreviewBadge">VORTEX VALKYRIE X</div>
+            <img
+              id="cfgPreviewImg"
+              src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSZnf1LdBvPJWSGnRPC7dZiFBZPyJ8q9DDohQIuNb8GdnVutSVWXbjj3R77eb4d6oMI4R1yBDOOIf8ELM8"
+              alt="Konfigurator avtomobil ko'rinishi"
+              class="vm-showcase-img"
+              style="height: 310px;"
+            />
+            <div class="vm-telemetry-bar">
+              <div class="vm-telemetry-item">
+                <span>Tanlangan Rang</span>
+                <strong id="cfgColorLabel">Obsidian Qora</strong>
+              </div>
+              <div class="vm-telemetry-item">
+                <span>Disk Paketi</span>
+                <strong id="cfgWheelLabel">21" Forged Aero</strong>
+              </div>
+              <div class="vm-telemetry-item">
+                <span>Yakuniy Narx</span>
+                <strong id="cfgTotalPrice" style="color: var(--accent-cyan);">$184,000</strong>
+              </div>
+            </div>
+          </div>
+
+          <h3 style="font-family: var(--font-display); margin-bottom: 12px;">Tanlangan Komplektatsiya</h3>
+          <ul class="vm-spec-list" id="cfgSummaryList">
+            <li><strong>Model:</strong> VORTEX Valkyrie X</li>
+            <li><strong>Rang:</strong> Obsidian Qora (+$0)</li>
+            <li><strong>Disklar:</strong> 21" Forged Aero (+$0)</li>
+            <li><strong>Avtopilot:</strong> VORTEX Drive Standard (+$0)</li>
+          </ul>
+          <button type="button" class="vm-btn vm-btn-primary" id="cfgSaveOrderBtn" style="width: 100%;">
+            Konfiguratsiyani Buyurtmaga Qo‘shish
+          </button>
+        </div>
+
+        <!-- RIGHT: CONTROLS -->
+        <div class="vm-panel">
+          <form id="configuratorForm" class="vm-form-grid">
+            <div class="vm-form-group is-full">
+              <label for="cfgModelSelect" class="vm-label">1. Avtomobil Modelini Tanlang</label>
+              <select id="cfgModelSelect" class="vm-select">
+                <option value="valkyrie-x" data-name="VORTEX Valkyrie X" data-price="184000" data-img="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSZnf1LdBvPJWSGnRPC7dZiFBZPyJ8q9DDohQIuNb8GdnVutSVWXbjj3R77eb4d6oMI4R1yBDOOIf8ELM8">VORTEX Valkyrie X — $184,000</option>
+                <option value="sovereign-s" data-name="VORTEX Sovereign S" data-price="96500" data-img="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSr1YdsC2_85pyS116NK52OfnGaaiVuBZNrgLxzZqfWbr8y1piZYCAJGSwahPJCDQwrp1OInX4VctUp-YU">VORTEX Sovereign S — $96,500</option>
+                <option value="horizon-awd" data-name="VORTEX Horizon AWD" data-price="112000" data-img="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTPOPZE7bJ0KGTRYltppH4NpIz6pqKw1T_xAQyUonN1pzNbafVwp950SE9XgmmdjNjrwrGPNHRI3rM7PLY">VORTEX Horizon AWD — $112,000</option>
+              </select>
+            </div>
+
+            <div class="vm-form-group is-full">
+              <span class="vm-label">2. Kuzov Rangi</span>
+              <div class="vm-swatch-list" id="cfgColorSwatches">
+                <button type="button" class="vm-swatch-btn is-selected" data-color="Obsidian Qora" data-price="0" style="background: #0d1117;" title="Obsidian Qora"></button>
+                <button type="button" class="vm-swatch-btn" data-color="Neon Moviy" data-price="2800" style="background: #00e5ff;" title="Neon Moviy"></button>
+                <button type="button" class="vm-swatch-btn" data-color="Vortex Qizil" data-price="3500" style="background: #ff2a55;" title="Vortex Qizil"></button>
+                <button type="button" class="vm-swatch-btn" data-color="Titan Kumush" data-price="2200" style="background: #9aa7bd;" title="Titan Kumush"></button>
+              </div>
+            </div>
+
+            <div class="vm-form-group">
+              <label for="cfgWheelSelect" class="vm-label">3. Disklar To‘plami</label>
+              <select id="cfgWheelSelect" class="vm-select">
+                <option value="21-aero" data-name='21" Forged Aero' data-price="0">21" Forged Aero ($0)</option>
+                <option value="22-track" data-name='22" Carbon Track' data-price="4500">22" Carbon Track (+$4,500)</option>
+              </select>
+            </div>
+
+            <div class="vm-form-group">
+              <label for="cfgAutopilotSelect" class="vm-label">4. Intellektual Paket</label>
+              <select id="cfgAutopilotSelect" class="vm-select">
+                <option value="standard" data-name="VORTEX Drive Standard" data-price="0">Drive Standard ($0)</option>
+                <option value="full-l4" data-name="VORTEX Neural L4 Pro" data-price="8500">Neural L4 Pro (+$8,500)</option>
+              </select>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vm-footer" id="vmFooter">
+    <div class="vm-container vm-footer-grid">
+      <div class="vm-footer-col">
+        <a href="index.html" class="vm-logo vm-logo-footer">
+          <span class="vm-logo-mark">VX</span>
+          <span class="vm-logo-text">
+            <strong>VORTEX MOTORS</strong>
+            <small>FUTURE MOBILITY</small>
+          </span>
+        </a>
+        <p class="vm-footer-desc">Yuqori texnologiyali elektr transport vositalari va aqlli mobillik ekotizimi.</p>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Sahifalar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="models.html">Modellar katalogi</a></li>
+          <li><a href="configurator.html">Avto konfigurator</a></li>
+          <li><a href="charging.html">Quvvatlash tarmog‘i</a></li>
+        </ul>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Xizmatlar</h4>
+        <ul class="vm-footer-links">
+          <li><a href="shop.html">Do‘kon va aksessuarlar</a></li>
+          <li><a href="test-drive.html">Test-drayvga yozilish</a></li>
+          <li><a href="login.html">Kirish / Ro‘yxatdan o‘tish</a></li>
+          <li><a href="admin.html">Admin boshqaruv paneli</a></li>
+        </ul>
+      </div>
+      <div class="vm-footer-col">
+        <h4>Aloqa Markazi</h4>
+        <ul class="vm-footer-links">
+          <li>Toshkent sh., Yunusobod / Markaziy Hub</li>
+          <li>+998 (71) 200-45-90</li>
+          <li>support@vortexmotors.uz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="vm-container vm-footer-bottom">
+      <p>© <span id="currentYear">2026</span> <strong>VORTEX MOTORS</strong>. Barcha huquqlar himoyalangan.</p>
+      <p class="vm-footer-note">Dark Mode Edition • Studio Configurator</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
